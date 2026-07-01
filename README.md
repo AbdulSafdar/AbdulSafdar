@@ -2,10 +2,9 @@
 
 ## About Me
 
-I'm an aspiring data scientist currently pursuing the Master of Data Science (MDS) program at UBC. I hold a BSc in Natural Sciences with a concentration in Mathematics and Statistics from the University of Calgary, where I developed a strong foundation in experimental design, statistical analysis, and quantitative reasoning.
+I recently completed a Master of Data Science at the University of British Columbia and hold a Bachelor of Science in Natural Sciences with a concentration in General Mathematics from the University of Calgary. My academic background has provided a strong foundation in statistics, experimental design, machine learning, data visualization, and quantitative problem-solving.
 
-I'm passionate about using data to tell compelling stories through clear, impactful visualizations, and about building predictive models that solve real-world problems. My academic and project experience has given me hands-on skills in data wrangling, exploratory analysis, and communicating insights to diverse audiences. I'm excited to apply these skills to meaningful challenges in industry and research.
-
+I'm passionate about transforming complex data into actionable insights through effective visualization, analytics, and predictive modeling. Through hands-on projects, including developing interactive dashboards, building ETL pipelines, and analyzing large real-world datasets, I've gained experience in data wrangling, exploratory analysis, and communicating technical findings to both technical and non-technical audiences. I'm excited to apply these skills to solve meaningful business and research problems while continuing to grow as a data professional.
 
 ## Projects
 
