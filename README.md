@@ -22,7 +22,11 @@ An interactive Dash dashboard visualizing longevity metrics from the Gapminder d
 
 ### BCIRPU: Creating Online Interactive Injury Data Visualizations
 
-A Shiny dashboard for the BC Injury Research and Prevention Unit's cost of injury data. Features a full end-to-end data pipeline for cleaning and merging Excel workbook data, clear metric visualizations with interpretive components, and comprehensive user documentation for onboarding.
+A Shiny dashboard developed for the BC Injury Research and Prevention Unit (BCIRPU) to make British Columbia cost-of-injury data more accessible and interactive.
+
+The project includes an end-to-end data pipeline for cleaning, transforming, and integrating data from 20+ Excel source files, interactive visualizations with contextual and interpretive components, and comprehensive technical and user documentation to support handoff and future development.
+
+Following completion of the project, BCIRPU adapted and deployed the dashboard as a public-facing interactive supplement to its Cost of Injury in British Columbia report. The deployed version includes modifications made by BCIRPU and differs from the version developed by our capstone team. It can be viewed [here.](https://www.costofinjury.ca/bc/interactive-dashboard)
 
 ## Data Science Skills
 
